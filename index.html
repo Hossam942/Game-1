@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game  - Free To Play</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header Banner & Navigation -->
+    <header class="main-header">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fa-solid fa-gamepad"></i>
+                <span>GAMES</span>
+            </div>
+            <nav class="categories-nav">
+                <button class="nav-btn active" data-category="">ALL</button>
+                <button class="nav-btn" data-category="mmorpg">MMORPG</button>
+                <button class="nav-btn" data-category="shooter">SHOOTER</button>
+                <button class="nav-btn" data-category="sailing">SAILING</button>
+                <button class="nav-btn" data-category="permadeath">PERMADEATH</button>
+                <button class="nav-btn" data-category="superhero">SUPERHERO</button>
+                <button class="nav-btn" data-category="pixel">PIXEL</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Games Grid -->
+    <main class="container">
+        <div id="games-container" class="games-grid">
+            <!-- Data will be loaded here -->
+        </div>
+    </main>
+
+    <div id="details-modal" class="modal-overlay hidden">
+        <div class="modal-content">
+            <button id="close-modal-btn" class="close-btn" type="button" aria-label="Close">&times;</button>
+            <div id="modal-body">
+                <!-- Details will be loaded dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <script src="js/apis/gamesList.js"></script>
+    <script src="js/apis/gameDetails.js"></script>
+    <script src="js/apis/app.js"></script>
+</body>
+</html>
